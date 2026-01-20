@@ -32,10 +32,17 @@
             Console.WriteLine(a);
             Console.WriteLine(a++); //if ++ is on the right it will do the operation during the next a command. best practice to just put it on the left
             Console.WriteLine(a);
-            */
-
-
             
+
+            // int examples
+            int firstNumber = 5;
+            int secondNumber = 10;
+            Console.WriteLine($"{firstNumber} + {secondNumber} = {firstNumber + secondNumber}");//formatted string using $
+            Console.WriteLine($"{firstNumber} - {secondNumber} = {firstNumber - secondNumber}");
+            Console.WriteLine($"{firstNumber} / {secondNumber} = {firstNumber / secondNumber}");
+            Console.WriteLine($"{firstNumber} * {secondNumber} = {firstNumber * secondNumber}");
+            Console.WriteLine($"{firstNumber} % {secondNumber} = {firstNumber % secondNumber}");
+            */
             //pause
             Console.Read();
         }
