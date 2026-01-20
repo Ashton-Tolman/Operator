@@ -4,7 +4,7 @@
     {
         static void Main(string[] args)
         {
-            
+            /*
             Console.WriteLine(5 + 5);
             Console.WriteLine(5 - 3);
             Console.WriteLine(5 / 20); //Integer Division
@@ -19,7 +19,23 @@
             Console.WriteLine(5 != 2); //output True
             Console.WriteLine(5 >= 2); //output True
             Console.WriteLine(5 <= 2); //output False
+            
 
+            // compund operators
+            int a = 5; //assign 5 to variable a
+            //a = a + 9; is the same as
+            //a += 9; replaces the a variable with whatever the previous a was + 9
+            a += 9;
+            Console.WriteLine(a);
+
+            Console.WriteLine(++a); //++ is increment by one
+            Console.WriteLine(a);
+            Console.WriteLine(a++); //if ++ is on the right it will do the operation during the next a command. best practice to just put it on the left
+            Console.WriteLine(a);
+            */
+
+
+            
             //pause
             Console.Read();
         }
